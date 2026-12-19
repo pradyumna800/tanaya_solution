@@ -1,0 +1,37 @@
+@base = http://localhost:4000
+
+### Health
+GET {{base}}/health
+
+### Create organization
+# @name organization
+POST {{base}}/api/v1/organizations
+Content-Type: application/json
+
+{"name":"Example Studio"}
+
+### Create project
+# @name project
+POST {{base}}/api/v1/projects
+Content-Type: application/json
+
+{"organizationId":"{{organization.response.body.data.id}}","name":"Website refresh"}
+
+### Create task
+# @name task
+POST {{base}}/api/v1/tasks
+Content-Type: application/json
+
+{"projectId":"{{project.response.body.data.id}}","title":"Review homepage"}
+
+### Update task
+PATCH {{base}}/api/v1/tasks/{{task.response.body.data.id}}
+Content-Type: application/json
+
+{"status":"done"}
+
+### List tasks
+GET {{base}}/api/v1/tasks?limit=10&page=1&status=done
+
+### Activity history
+GET {{base}}/api/v1/activity

@@ -1,0 +1,21 @@
+
+> worksphere-api@0.1.0 test
+> jest --runInBand
+
+PASS src/app.test.ts
+  WorkSphere API
+    √ reports health (51 ms)
+    √ creates an organization and records its activity (43 ms)
+    √ validates input and handles missing records (14 ms)
+    √ creates a project and task using returned identifiers (14 ms)
+    √ returns a useful error for malformed JSON (9 ms)
+    √ updates and deletes records with activity history (23 ms)
+    √ paginates and filters lists (22 ms)
+    √ rejects missing references and deletion of referenced records (12 ms)
+    √ validates updates and keeps activity read-only (8 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       9 passed, 9 total
+Snapshots:   0 total
+Time:        3.39 s
+Ran all test suites.

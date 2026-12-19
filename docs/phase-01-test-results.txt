@@ -1,0 +1,14 @@
+
+> worksphere@0.1.0 test
+> jest --runInBand
+
+PASS src/features/dashboard/WorkspaceOverview.test.tsx
+PASS src/features/dashboard/ProjectList.test.tsx
+PASS src/features/dashboard/view-model.test.ts
+PASS src/features/dashboard/roles.test.ts
+
+Test Suites: 4 passed, 4 total
+Tests:       10 passed, 10 total
+Snapshots:   0 total
+Time:        7.773 s
+Ran all test suites.
